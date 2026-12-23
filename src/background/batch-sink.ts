@@ -8,6 +8,7 @@
 // ManualBatchJob, so Scroll (manual-batch.ts) and Auto Full/Auto Fast (graphql-batch.ts)
 // share them unchanged.
 
+import { saveMarkdownAsRtfd } from './rtfd-export';
 import type { Document } from '../ast/types';
 import { renderDigest } from '../ast/render-digest';
 import { renderMarkdown } from '../ast/render-markdown';
@@ -144,6 +145,9 @@ export function buildCombined(format: BatchFormat, docs: Document[], opts: Forma
       return { content: JSON.stringify(docs, null, 2), mime: 'application/json', ext: 'json' };
     case 'csv':
       return { content: buildCsvTable(docs.map((doc) => docToExtracted(doc)), opts), mime: 'text/csv', ext: 'csv' };
+    case 'rtfd':
+      return { content: renderDigest(docs), mime: 'application/x-rtfd', ext: 'rtfd' };
+
   }
 }
 
@@ -202,6 +206,16 @@ export async function startFileDownload(
 }
 
 function downloadThrottled(options: chrome.downloads.DownloadOptions): Promise<void> {
+  if (options.filename && options.filename.endsWith('.rtfd')) {
+    return (async () => {
+      const stored = await chrome.storage.local.get('xclipper_settings');
+      const convertToHeif = Boolean((stored['xclipper_settings'] as { rtfdHeif?: boolean } | undefined)?.rtfdHeif);
+      const commaIdx = options.url.indexOf(',');
+      const mdText = commaIdx !== -1 ? decodeURIComponent(options.url.slice(commaIdx + 1)) : '';
+      await saveMarkdownAsRtfd(mdText, options.filename!, convertToHeif);
+    })();
+  }
+
   return new Promise((resolve) => {
     const finish = (): void => {
       inflight--;

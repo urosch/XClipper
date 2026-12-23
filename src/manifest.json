@@ -9,8 +9,13 @@
     "activeTab",
     "alarms",
     "contextMenus",
-    "downloads",
+    "nativeMessaging",
     "storage"
+  ],
+    "host_permissions": [
+    "*://x.com/*",
+    "*://api.x.com/*",
+    "*://twimg.com/*"
   ],
   "optional_permissions": [
     "webRequest"

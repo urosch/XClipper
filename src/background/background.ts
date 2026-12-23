@@ -1,3 +1,5 @@
+import { installSafariDownloadsPolyfill } from './safari-downloads';
+installSafariDownloadsPolyfill();
 import type {
   AutoExtractRequest,
   ContextUrlRequest,
@@ -18,6 +20,9 @@ import { buildZip, zipDataUrl } from './zip';
 import { startFileDownload } from './batch-sink';
 import { resolveVideoUrls } from './resolve-video';
 import { receiveFullText, resolveFullText } from './resolve-full-text';
+import { saveMarkdownAsRtfd } from './rtfd-export';
+
+
 
 // ─── Context menu: Save / Copy tweet as Markdown ────────────────────
 
@@ -263,12 +268,16 @@ async function startDownload(options: chrome.downloads.DownloadOptions): Promise
 }
 
 async function downloadMd(message: DownloadRequest): Promise<DownloadResponse> {
-  // Prepend the user-configured subfolder before sanitization so the
-  // existing `..` / leading-slash / illegal-char stripping in
-  // `sanitizeFilePath` applies to the combined path too.
   const folder = await loadDownloadFolder();
   const prefix = folder ? folder + '/' : '';
 
+  // ─── Safari Native .rtfd Export ───
+  if (message.filename.endsWith('.rtfd')) {
+    const stored = await chrome.storage.local.get(SETTINGS_KEY);
+    const convertToHeif = Boolean((stored[SETTINGS_KEY] as { rtfdHeif?: boolean } | undefined)?.rtfdHeif);
+    await saveMarkdownAsRtfd(message.content, sanitizeFilePath(prefix + message.filename), convertToHeif);
+    return { success: true, downloadId: Date.now() };
+  }
   // Zip mode: the media goes inside the archive rather than beside it, so
   // the bytes are fetched here instead of handed to chrome.downloads.
   if (message.zip) {

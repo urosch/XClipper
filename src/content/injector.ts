@@ -417,3 +417,15 @@ document.addEventListener('contextmenu', (e) => {
     /* extension context gone */
   }
 }, true);
+chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
+  if (msg?.type === 'SAFARI_TRIGGER_DOWNLOAD') {
+    const a = document.createElement('a');
+    a.href = msg.url;
+    a.download = msg.filename;
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    sendResponse({ ok: true });
+  }
+});

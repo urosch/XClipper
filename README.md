@@ -127,6 +127,29 @@ The popup keeps per-export toggles (**Save images locally**, **Show engagement s
 
 Install **XClipper** from the [Chrome Web Store](https://chromewebstore.google.com/detail/xclipper/epmmehilhbpkgcjbcohgkmihlalagkho).
 
+### Safari (macOS) — with Native `.rtfd` & HEIF Export for Apple Notes
+
+This fork adds a Safari download polyfill and native macOS `.rtfd` export (with optional HEIC/HEIF image compression) for direct import into **Apple Notes**.
+
+1. **Build the extension:**
+   ```bash
+   git clone https://github.com/urosch/XClipper.git
+   cd XClipper
+   npm install
+   npm run build
+   ```
+2. **Generate the Xcode wrapper project:**
+   ```bash
+   xcrun safari-web-extension-converter ./dist --app-name "XClipper" --bundle-identifier "com.local.xclipper" --swift --macos-only
+   ```
+3. **Add the native Swift `.rtfd` handler:**
+   * In Xcode, replace the generated `XClipper Extension/SafariWebExtensionHandler.swift` with `safari/SafariWebExtensionHandler.swift` from this repo.
+   * Under **XClipper Extension > Signing & Capabilities > App Sandbox**, enable **Outgoing Connections (Client)** and set **Downloads Folder** to **Read/Write**.
+   * Ensure the extension's Bundle Identifier is prefixed with the parent app's ID (e.g., `com.local.xclipper.Extension`).
+4. **Run & enable in Safari:**
+   * Press `Cmd + R` in Xcode to build the wrapper app.
+   * In Safari, enable **Safari > Settings > Advanced > Show features for web developers**, then check **Develop > Allow Unsigned Extensions** and enable **XClipper** under **Safari > Settings > Extensions**.
+
 ### From source
 
 ```bash

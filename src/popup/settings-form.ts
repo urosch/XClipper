@@ -58,6 +58,7 @@ import {
   tagsFieldLabel,
   filenamePreview,
   filenameAutocomplete,
+  chkRtfdHeif,
 } from './dom';
 
 const t = (key: string, fallback: string): string => chrome.i18n.getMessage(key) || fallback;
@@ -131,6 +132,7 @@ export function readSettingsForm(): Settings {
     batchFormat: batchFormatSelect.value as BatchFormat,
     batchOutput: readBatchOutput(),
     batchZip: chkZip.checked,
+    rtfdHeif: chkRtfdHeif.checked,
     frontmatterFields,
     frontmatterFieldsObsidian,
     settingsSectionsOpen,
@@ -409,6 +411,7 @@ export function initSettingsForm(): void {
     batchFormatSelect.value = settings.batchFormat;
     setBatchOutput(settings.batchOutput);
     chkZip.checked = settings.batchZip;
+    chkRtfdHeif.checked = Boolean(settings.rtfdHeif);
     syncBatchControls();
     frontmatterFields = { ...settings.frontmatterFields };
     frontmatterFieldsObsidian = { ...settings.frontmatterFieldsObsidian };
@@ -541,6 +544,7 @@ export function initSettingsForm(): void {
     updateTagsTemplateEnabled();
     persistAll();
   });
+  chkRtfdHeif.addEventListener('change', persistAll);
   chkCloseTab.addEventListener('change', persistAll);
   chkInlineCopies.addEventListener('change', persistAll);
   chkShowInline.addEventListener('change', () => {

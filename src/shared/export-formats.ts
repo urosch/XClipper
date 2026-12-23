@@ -25,7 +25,7 @@ import {
   todayISODate,
 } from './post-process';
 
-export type ExportFormat = 'html' | 'json' | 'txt' | 'csv';
+export type ExportFormat = 'html' | 'json' | 'txt' | 'csv' | 'rtfd';
 
 export interface FormatExport {
   content: string;
@@ -61,6 +61,14 @@ export function buildFormatExport(
         content: renderPdfHtml(data.body, { includeEngagement: opts.includeEngagement }),
         mime: 'text/html',
         ext: 'html',
+      };
+    }
+    case 'rtfd': {
+      if (!data.body) throw new Error('rtfd export needs the document AST.');
+      return {
+        content: data.markdown,
+        mime: 'application/x-rtfd',
+        ext: 'rtfd',
       };
     }
     case 'json':

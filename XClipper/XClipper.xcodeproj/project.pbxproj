@@ -1,0 +1,665 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		293BD9EC30DBC42100D9944B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293BD9EB30DBC42100D9944B /* AppDelegate.swift */; };
+		293BD9F030DBC42100D9944B /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 293BD9EE30DBC42100D9944B /* Main.html */; };
+		293BD9F230DBC42100D9944B /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 293BD9F130DBC42100D9944B /* Icon.png */; };
+		293BD9F430DBC42100D9944B /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 293BD9F330DBC42100D9944B /* Style.css */; };
+		293BD9F630DBC42100D9944B /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 293BD9F530DBC42100D9944B /* Script.js */; };
+		293BD9F830DBC42100D9944B /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293BD9F730DBC42100D9944B /* ViewController.swift */; };
+		293BD9FB30DBC42100D9944B /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 293BD9F930DBC42100D9944B /* Main.storyboard */; };
+		293BD9FD30DBC42200D9944B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 293BD9FC30DBC42200D9944B /* Assets.xcassets */; };
+		293BDA0430DBC42200D9944B /* XClipper Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 293BDA0330DBC42200D9944B /* XClipper Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		293BDA0930DBC42200D9944B /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293BDA0830DBC42200D9944B /* SafariWebExtensionHandler.swift */; };
+		293BDA2030DBC42200D9944B /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1530DBC42200D9944B /* popup.js */; };
+		293BDA2130DBC42200D9944B /* injector.js in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1630DBC42200D9944B /* injector.js */; };
+		293BDA2230DBC42200D9944B /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1730DBC42200D9944B /* background.js */; };
+		293BDA2330DBC42200D9944B /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1830DBC42200D9944B /* popup.html */; };
+		293BDA2430DBC42200D9944B /* print.html in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1930DBC42200D9944B /* print.html */; };
+		293BDA2530DBC42200D9944B /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1A30DBC42200D9944B /* icons */; };
+		293BDA2630DBC42200D9944B /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1B30DBC42200D9944B /* manifest.json */; };
+		293BDA2730DBC42200D9944B /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1C30DBC42200D9944B /* popup.css */; };
+		293BDA2830DBC42200D9944B /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1D30DBC42200D9944B /* _locales */; };
+		293BDA2930DBC42200D9944B /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1E30DBC42200D9944B /* content.js */; };
+		293BDA2A30DBC42200D9944B /* print.js in Resources */ = {isa = PBXBuildFile; fileRef = 293BDA1F30DBC42200D9944B /* print.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		293BDA0530DBC42200D9944B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 293BD9E030DBC42100D9944B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 293BDA0230DBC42200D9944B;
+			remoteInfo = "XClipper Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		293BDA1030DBC42200D9944B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				293BDA0430DBC42200D9944B /* XClipper Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		293BD9E830DBC42100D9944B /* XClipper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = XClipper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		293BD9EB30DBC42100D9944B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		293BD9EF30DBC42100D9944B /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		293BD9F130DBC42100D9944B /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		293BD9F330DBC42100D9944B /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		293BD9F530DBC42100D9944B /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		293BD9F730DBC42100D9944B /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		293BD9FA30DBC42100D9944B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		293BD9FC30DBC42200D9944B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		293BD9FE30DBC42200D9944B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		293BDA0330DBC42200D9944B /* XClipper Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "XClipper Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		293BDA0830DBC42200D9944B /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		293BDA0A30DBC42200D9944B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		293BDA1530DBC42200D9944B /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = ../../dist/popup.js; sourceTree = "<group>"; };
+		293BDA1630DBC42200D9944B /* injector.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = injector.js; path = ../../dist/injector.js; sourceTree = "<group>"; };
+		293BDA1730DBC42200D9944B /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = ../../dist/background.js; sourceTree = "<group>"; };
+		293BDA1830DBC42200D9944B /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = ../../dist/popup.html; sourceTree = "<group>"; };
+		293BDA1930DBC42200D9944B /* print.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = print.html; path = ../../dist/print.html; sourceTree = "<group>"; };
+		293BDA1A30DBC42200D9944B /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = ../../dist/icons; sourceTree = "<group>"; };
+		293BDA1B30DBC42200D9944B /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../dist/manifest.json; sourceTree = "<group>"; };
+		293BDA1C30DBC42200D9944B /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = popup.css; path = ../../dist/popup.css; sourceTree = "<group>"; };
+		293BDA1D30DBC42200D9944B /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = ../../dist/_locales; sourceTree = "<group>"; };
+		293BDA1E30DBC42200D9944B /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = ../../dist/content.js; sourceTree = "<group>"; };
+		293BDA1F30DBC42200D9944B /* print.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = print.js; path = ../../dist/print.js; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		293BD9E530DBC42100D9944B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		293BDA0030DBC42200D9944B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		293BD9DF30DBC42100D9944B = {
+			isa = PBXGroup;
+			children = (
+				293BD9EA30DBC42100D9944B /* XClipper */,
+				293BDA0730DBC42200D9944B /* XClipper Extension */,
+				293BD9E930DBC42100D9944B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		293BD9E930DBC42100D9944B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				293BD9E830DBC42100D9944B /* XClipper.app */,
+				293BDA0330DBC42200D9944B /* XClipper Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		293BD9EA30DBC42100D9944B /* XClipper */ = {
+			isa = PBXGroup;
+			children = (
+				293BD9EB30DBC42100D9944B /* AppDelegate.swift */,
+				293BD9F730DBC42100D9944B /* ViewController.swift */,
+				293BD9F930DBC42100D9944B /* Main.storyboard */,
+				293BD9FC30DBC42200D9944B /* Assets.xcassets */,
+				293BD9FE30DBC42200D9944B /* Info.plist */,
+				293BD9ED30DBC42100D9944B /* Resources */,
+			);
+			path = XClipper;
+			sourceTree = "<group>";
+		};
+		293BD9ED30DBC42100D9944B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				293BD9EE30DBC42100D9944B /* Main.html */,
+				293BD9F130DBC42100D9944B /* Icon.png */,
+				293BD9F330DBC42100D9944B /* Style.css */,
+				293BD9F530DBC42100D9944B /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		293BDA0730DBC42200D9944B /* XClipper Extension */ = {
+			isa = PBXGroup;
+			children = (
+				293BDA1430DBC42200D9944B /* Resources */,
+				293BDA0830DBC42200D9944B /* SafariWebExtensionHandler.swift */,
+				293BDA0A30DBC42200D9944B /* Info.plist */,
+			);
+			path = "XClipper Extension";
+			sourceTree = "<group>";
+		};
+		293BDA1430DBC42200D9944B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				293BDA1530DBC42200D9944B /* popup.js */,
+				293BDA1630DBC42200D9944B /* injector.js */,
+				293BDA1730DBC42200D9944B /* background.js */,
+				293BDA1830DBC42200D9944B /* popup.html */,
+				293BDA1930DBC42200D9944B /* print.html */,
+				293BDA1A30DBC42200D9944B /* icons */,
+				293BDA1B30DBC42200D9944B /* manifest.json */,
+				293BDA1C30DBC42200D9944B /* popup.css */,
+				293BDA1D30DBC42200D9944B /* _locales */,
+				293BDA1E30DBC42200D9944B /* content.js */,
+				293BDA1F30DBC42200D9944B /* print.js */,
+			);
+			name = Resources;
+			path = "XClipper Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		293BD9E730DBC42100D9944B /* XClipper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 293BDA1130DBC42200D9944B /* Build configuration list for PBXNativeTarget "XClipper" */;
+			buildPhases = (
+				293BD9E430DBC42100D9944B /* Sources */,
+				293BD9E530DBC42100D9944B /* Frameworks */,
+				293BD9E630DBC42100D9944B /* Resources */,
+				293BDA1030DBC42200D9944B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				293BDA0630DBC42200D9944B /* PBXTargetDependency */,
+			);
+			name = XClipper;
+			productName = XClipper;
+			productReference = 293BD9E830DBC42100D9944B /* XClipper.app */;
+			productType = "com.apple.product-type.application";
+		};
+		293BDA0230DBC42200D9944B /* XClipper Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 293BDA0D30DBC42200D9944B /* Build configuration list for PBXNativeTarget "XClipper Extension" */;
+			buildPhases = (
+				293BD9FF30DBC42200D9944B /* Sources */,
+				293BDA0030DBC42200D9944B /* Frameworks */,
+				293BDA0130DBC42200D9944B /* Resources */,
+			);
+			buildRules = (
+			);
+			name = "XClipper Extension";
+			productName = "XClipper Extension";
+			productReference = 293BDA0330DBC42200D9944B /* XClipper Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		293BD9E030DBC42100D9944B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					293BD9E730DBC42100D9944B = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					293BDA0230DBC42200D9944B = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 293BD9E330DBC42100D9944B /* Build configuration list for PBXProject "XClipper" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 293BD9DF30DBC42100D9944B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 293BD9E930DBC42100D9944B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				293BD9E730DBC42100D9944B /* XClipper */,
+				293BDA0230DBC42200D9944B /* XClipper Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		293BD9E630DBC42100D9944B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				293BD9F230DBC42100D9944B /* Icon.png in Resources */,
+				293BD9FB30DBC42100D9944B /* Main.storyboard in Resources */,
+				293BD9F630DBC42100D9944B /* Script.js in Resources */,
+				293BD9F030DBC42100D9944B /* Main.html in Resources */,
+				293BD9FD30DBC42200D9944B /* Assets.xcassets in Resources */,
+				293BD9F430DBC42100D9944B /* Style.css in Resources */,
+			);
+		};
+		293BDA0130DBC42200D9944B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				293BDA2830DBC42200D9944B /* _locales in Resources */,
+				293BDA2130DBC42200D9944B /* injector.js in Resources */,
+				293BDA2630DBC42200D9944B /* manifest.json in Resources */,
+				293BDA2330DBC42200D9944B /* popup.html in Resources */,
+				293BDA2930DBC42200D9944B /* content.js in Resources */,
+				293BDA2430DBC42200D9944B /* print.html in Resources */,
+				293BDA2730DBC42200D9944B /* popup.css in Resources */,
+				293BDA2530DBC42200D9944B /* icons in Resources */,
+				293BDA2A30DBC42200D9944B /* print.js in Resources */,
+				293BDA2230DBC42200D9944B /* background.js in Resources */,
+				293BDA2030DBC42200D9944B /* popup.js in Resources */,
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		293BD9E430DBC42100D9944B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				293BD9F830DBC42100D9944B /* ViewController.swift in Sources */,
+				293BD9EC30DBC42100D9944B /* AppDelegate.swift in Sources */,
+			);
+		};
+		293BD9FF30DBC42200D9944B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				293BDA0930DBC42200D9944B /* SafariWebExtensionHandler.swift in Sources */,
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		293BDA0630DBC42200D9944B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 293BDA0230DBC42200D9944B /* XClipper Extension */;
+			targetProxy = 293BDA0530DBC42200D9944B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		293BD9EE30DBC42100D9944B /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				293BD9EF30DBC42100D9944B /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		293BD9F930DBC42100D9944B /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				293BD9FA30DBC42100D9944B /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		293BDA0B30DBC42200D9944B /* Debug configuration for PBXProject "XClipper" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		293BDA0C30DBC42200D9944B /* Release configuration for PBXProject "XClipper" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		293BDA0E30DBC42200D9944B /* Debug configuration for PBXNativeTarget "XClipper Extension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6PRVQ847;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "XClipper Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "XClipper Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.xclipper.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		293BDA0F30DBC42200D9944B /* Release configuration for PBXNativeTarget "XClipper Extension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6PRVQ847;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "XClipper Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "XClipper Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.xclipper.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		293BDA1230DBC42200D9944B /* Debug configuration for PBXNativeTarget "XClipper" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6PRVQ847;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XClipper/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XClipper;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				INFOPLIST_KEY_NSViewGestureRecognizerIsExclusive = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.xclipper;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		293BDA1330DBC42200D9944B /* Release configuration for PBXNativeTarget "XClipper" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6PRVQ847;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XClipper/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XClipper;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				INFOPLIST_KEY_NSViewGestureRecognizerIsExclusive = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.xclipper;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		293BD9E330DBC42100D9944B /* Build configuration list for PBXProject "XClipper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				293BDA0B30DBC42200D9944B /* Debug configuration for PBXProject "XClipper" */,
+				293BDA0C30DBC42200D9944B /* Release configuration for PBXProject "XClipper" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		293BDA0D30DBC42200D9944B /* Build configuration list for PBXNativeTarget "XClipper Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				293BDA0E30DBC42200D9944B /* Debug configuration for PBXNativeTarget "XClipper Extension" */,
+				293BDA0F30DBC42200D9944B /* Release configuration for PBXNativeTarget "XClipper Extension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		293BDA1130DBC42200D9944B /* Build configuration list for PBXNativeTarget "XClipper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				293BDA1230DBC42200D9944B /* Debug configuration for PBXNativeTarget "XClipper" */,
+				293BDA1330DBC42200D9944B /* Release configuration for PBXNativeTarget "XClipper" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 293BD9E030DBC42100D9944B /* Project object */;
+	validationLevel = 1;
+}

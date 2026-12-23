@@ -110,6 +110,15 @@
               </svg>
               <span class="btn-label">.json</span>
             </button>
+            <button id="btn-fmt-rtfd" class="btn-fmt" type="button" role="radio" aria-checked="false"
+              data-format="rtfd" data-tooltip="Apple Notes RTFD bundle with embedded images.">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+              </svg>
+              <span class="btn-label">.rtfd</span>
+            </button>
             <button id="btn-fmt-md" class="btn-fmt" type="button" role="radio" aria-checked="true"
               data-format="md" data-tooltip="Markdown — the full formatted export." data-i18n-tooltip="btn_md_hint">
               <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -403,6 +412,14 @@
             <input type="checkbox" id="chk-zip" class="toggle-input" />
             <span class="toggle-switch"></span>
           </label>
+          
+          <label class="toggle-label" data-tooltip="Compress RTFD images to HEIC/HEIF on macOS to reduce file size." data-i18n-tooltip="opt_rtfd-heif">
+            <span class="toggle-text">
+              <span data-i18n="opt_rtfd-heif">Convert RTFD images to HEIF (.heic)</span>
+            </span>
+            <input type="checkbox" id="chk-rtfd-heif" class="toggle-input" />
+            <span class="toggle-switch"></span>
+          </label>
           <div id="batch-format-controls" class="batch-format-controls hidden">
           <label class="toggle-label" data-tooltip="When batch-exporting a profile, also include the Reposts tab. Off = the profile owner's own posts only. For Auto Full or Auto Fast, open that tab once before you export." data-i18n-tooltip="opt_include_reposts_title">
             <span class="toggle-text">
@@ -426,6 +443,7 @@
               <option value="html">HTML (.html)</option>
               <option value="json">JSON (.json)</option>
               <option value="csv">CSV (.csv)</option>
+              <option value="rtfd">RTFD (.rtfd - Apple Notes)</option>
             </select>
           </label>
           <div class="batch-field">

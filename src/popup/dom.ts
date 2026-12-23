@@ -38,6 +38,7 @@ export const outSeparate = document.getElementById('out-separate') as HTMLInputE
 export const outBoth = document.getElementById('out-both') as HTMLInputElement;
 export const outCombined = document.getElementById('out-combined') as HTMLInputElement;
 export const chkZip = document.getElementById('chk-zip') as HTMLInputElement;
+export const chkRtfdHeif = document.getElementById('chk-rtfd-heif') as HTMLInputElement;
 export const zipToggle = document.getElementById('zip-toggle') as HTMLLabelElement;
 export const btnBatchIconBookmarks = document.getElementById('btn-batch-icon-bookmarks') as unknown as SVGElement;
 export const btnBatchIconProfile = document.getElementById('btn-batch-icon-profile') as unknown as SVGElement;
@@ -49,6 +50,7 @@ export const tabBatchProfile = document.getElementById('tab-batch-profile') as H
 export const tabBatchSelection = document.getElementById('tab-batch-selection') as HTMLButtonElement;
 export const tabBatchLikes = document.getElementById('tab-batch-likes') as HTMLButtonElement;
 export const tabBatchTimeline = document.getElementById('tab-batch-timeline') as HTMLButtonElement;
+
 
 // ─── Batch engine and GraphQL fetch controls (ADR 0003) ───────────────────────────────────────────
 export const viewMain = document.getElementById('view-main') as HTMLElement;

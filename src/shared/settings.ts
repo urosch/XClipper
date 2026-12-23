@@ -16,10 +16,11 @@ export type FieldMap = Record<string, boolean>;
 
 // Batch file format ('md' plus the alternate single-export formats; PDF can't
 // batch). 'csv' is metadata-only and always lands as one combined file.
-export type BatchFormat = 'md' | 'txt' | 'html' | 'json' | 'csv';
+export type BatchFormat = 'md' | 'txt' | 'html' | 'json' | 'csv' | 'rtfd';
 export type BatchOutput = 'separate' | 'both' | 'combined';
 
 export interface Settings {
+  rtfdHeif: boolean;
   downloadImages: boolean;
   // Local video (.mp4) alongside local images. Deliberately a second boolean
   // rather than widening downloadImages into an enum: loadSettings spreads
@@ -67,6 +68,7 @@ export function allEnabled(keys: readonly string[]): FieldMap {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
+  rtfdHeif: false,
   downloadImages: false,
   saveVideos: false, // off — videos are 2–50MB, two orders of magnitude past images
   includeMetadata: true, // on by default
