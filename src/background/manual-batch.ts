@@ -91,7 +91,7 @@ function coerceOrigin(raw: unknown): ManualBatchJob['origin'] {
     : undefined;
 }
 
-const JOB_FORMATS = ['md', 'txt', 'html', 'json', 'csv'] as const;
+const JOB_FORMATS = ['md', 'txt', 'html', 'json', 'csv', 'rtfd'] as const;
 const JOB_OUTPUTS = ['separate', 'both', 'combined'] as const;
 
 function coerceFormat(raw: unknown): BatchFormat {

@@ -203,7 +203,7 @@ export interface ManualBatchStartRequest {
   handle?: string;
   // File format + grouping for the job (defaults: 'md' / 'separate'). PDF
   // can't batch, so it's not an option here.
-  format?: 'md' | 'txt' | 'html' | 'json' | 'csv';
+  format?: 'md' | 'txt' | 'html' | 'json' | 'csv' | 'rtfd';
   output?: 'separate' | 'both' | 'combined';
 }
 
